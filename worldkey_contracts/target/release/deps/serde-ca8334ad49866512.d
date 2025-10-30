@@ -1,0 +1,14 @@
+/Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/deps/serde-ca8334ad49866512.d: /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/build/serde-f99d0c369ec7edfc/out/private.rs
+
+/Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/deps/libserde-ca8334ad49866512.rlib: /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/build/serde-f99d0c369ec7edfc/out/private.rs
+
+/Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/deps/libserde-ca8334ad49866512.rmeta: /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/build/serde-f99d0c369ec7edfc/out/private.rs
+
+/Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/rubengo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/build/serde-f99d0c369ec7edfc/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/rubengo/Documentos/UTEZ/WorldKey2.0/worldkey_contracts/target/release/build/serde-f99d0c369ec7edfc/out
